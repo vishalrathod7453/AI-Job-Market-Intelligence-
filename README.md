@@ -302,7 +302,7 @@ The project defines two supervised Machine Learning problems.
 **Objective:** Predict whether a job posting has High, Medium, or Low hiring urgency.
 
 
-## Connect with me 
+## * Connect with me $ Link
 <p align="center">
   <a href="https://7nkdmwur7rvmpdeqp47ufb.streamlit.app/">
     <img src="https://img.shields.io/badge/🚀_Live_Dashboard-Open_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Streamlit Dashboard" />
