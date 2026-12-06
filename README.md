@@ -4,7 +4,6 @@
 
 **An End-to-End Data Analytics & Machine Learning Project to Explore AI Job Demand, Salary Trends, Technical Skills, and Hiring Intelligence.**
 
----
 
 ## 📌 1. Project Overview
 
@@ -172,13 +171,6 @@ The Tableau component is organized into four separate dashboards. Each dashboard
 ### Dashboard 3: Technical Skills Demand Analysis
 
 **Objective:** Identify the most valuable technical skills required in the AI job market.
-
-**KPIs:**
-
-- Python Demand %
-- SQL Demand %
-- Machine Learning Demand %
-- Cloud Demand %
 
 **Visualizations & Business Questions:**
 
