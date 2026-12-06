@@ -4,16 +4,6 @@
 
 **An End-to-End Data Analytics & Machine Learning Project to Explore AI Job Demand, Salary Trends, Technical Skills, and Hiring Intelligence.**
 
-\<p align="center">
-&#x20; \<a href="[https://7nkdmwur7rvmpdeqp47ufb.streamlit.app/](https://7nkdmwur7rvmpdeqp47ufb.streamlit.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/🚀\_Live_Dashboard-Open_App-FF4B4B?style=for-the-badge](https://img.shields.io/badge/🚀_Live_Dashboard-Open_App-FF4B4B?style=for-the-badge)" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Python-Analytics-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Analytics-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-Database-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Tableau-Visualization-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-Visualization-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Machine_Learning-Predictive_AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Machine_Learning-Predictive_AI-8A2BE2?style=for-the-badge)" />
-\</p>
-
 ---
 
 ## 📌 1. Project Overview
@@ -24,11 +14,49 @@ The AI and technology job market is evolving rapidly. Organizations and job seek
 
 This project uses SQL for business analysis, Python for data cleaning and exploratory data analysis, Tableau for interactive dashboards, and Machine Learning for predictive intelligence.
 
+The project aims to understand:
+
+- Which countries and industries have the highest AI job demand?
+- Which technical skills are most frequently required?
+- How do salary levels change with experience?
+- Which job roles offer the highest compensation?
+- How does remote work influence job opportunities?
+- Which job postings have high hiring urgency?
+- Can Machine Learning predict salary and hiring urgency?
+
 **Main Objective:** Convert raw AI job-market data into actionable insights that support recruitment planning, career decisions, workforce analysis, and data-driven business strategies.
 
 ## 📊 2. Dataset Information
 
 **Dataset Name:** AI Job Market Dataset.csv
+
+| Dataset Information |       Details |
+| ------------------- | ------------: |
+| Total Records       |        10,345 |
+| Total Features      |            19 |
+| Job Titles          |             6 |
+| Countries           |             7 |
+| Industries          |             6 |
+| Experience Levels   |             3 |
+| Data Coverage       |     2020–2026 |
+| Minimum Salary      |       $45,083 |
+| Maximum Salary      |      $204,143 |
+| Missing Values      | None observed |
+
+### Important Dataset Features
+
+| Category            | Features                              |
+| ------------------- | ------------------------------------- |
+| Job Information     | Job Title, Job Openings               |
+| Company Information | Company Size, Company Industry        |
+| Location            | Country                               |
+| Experience          | Experience Level, Years Experience    |
+| Education           | Education Level                       |
+| Work Arrangement    | Remote Type                           |
+| Salary              | Salary                                |
+| Technical Skills    | Python, SQL, ML, Deep Learning, Cloud |
+| Recruitment         | Hiring Urgency                        |
+| Time Analysis       | Job Posting Month, Job Posting Year   |
 
 *Dataset statistics are based on the supplied project dataset. The dataset's coverage and limitations should be considered when interpreting findings.*
 
@@ -101,11 +129,45 @@ The Tableau component is organized into four separate dashboards. Each dashboard
 
 **Objective:** Understand the overall AI job market and identify major hiring trends.
 
+**KPIs:**
+
+- Total Job Postings
+- Total Job Openings
+- Average Salary
+- High Urgency Jobs
+
+**Visualizations & Business Questions:**
+
+| Chart Name             | Business Question                                        |
+| ---------------------- | -------------------------------------------------------- |
+| KPI Cards              | What is the overall size and value of the AI job market? |
+| Filled World Map       | Which countries have the highest AI job demand?          |
+| Line Chart             | How has AI job demand changed over time?                 |
+| Horizontal Bar Chart   | Which AI job titles have the highest number of postings? |
+| Donut Chart            | What percentage of jobs are Remote, Hybrid, and On-site? |
+| Industry Ranking Chart | Which industries generate the highest AI hiring demand?  |
+
 ### Dashboard 2: Salary & Experience Analytics
 
 **Objective:** Analyze salary distribution and understand the relationship between experience and compensation.
 
-**KPIs:**                              |
+**KPIs:**
+
+- Average Salary
+- Median Salary
+- Highest Salary
+- Lowest Salary
+
+**Visualizations & Business Questions:**
+
+| Chart Name            | Business Question                                                     |
+| --------------------- | --------------------------------------------------------------------- |
+| Histogram             | How are salaries distributed across AI job opportunities?             |
+| Box Plot              | How does salary vary across experience levels?                        |
+| Scatter Plot          | What relationship exists between years of experience and salary?      |
+| Heat Map              | Which countries offer the highest salaries for each experience level? |
+| Bar Chart             | How does company size influence AI salaries?                          |
+| Comparative Bar Chart | Does education level affect salary?                                   |
 
 ### Dashboard 3: Technical Skills Demand Analysis
 
@@ -113,9 +175,43 @@ The Tableau component is organized into four separate dashboards. Each dashboard
 
 **KPIs:**
 
+- Python Demand %
+- SQL Demand %
+- Machine Learning Demand %
+- Cloud Demand %
+
+**Visualizations & Business Questions:**
+
+| Chart Name                   | Business Question                                                      |
+| ---------------------------- | ---------------------------------------------------------------------- |
+| Horizontal Stacked Bar Chart | Which technical skills are most demanded across AI jobs?               |
+| Heat Map                     | Which skills are most required for each job title?                     |
+| Treemap                      | Which skills dominate the AI job market?                               |
+| Side-by-Side Bar Chart       | How does Python demand compare with SQL, ML, Deep Learning, and Cloud? |
+| Radar Chart                  | Which AI roles require the strongest combination of technical skills?  |
+| Skill Combination Matrix     | Which technical skills are most commonly required together?            |
+
 ### Dashboard 4: Hiring Intelligence & Recruitment Analytics
 
 **Objective:** Analyze hiring urgency, recruitment patterns, and workforce opportunities.
+
+**KPIs:**
+
+- High Urgency Jobs
+- Total Openings
+- Average Openings per Job
+- Remote Hiring %
+
+**Visualizations & Business Questions:**
+
+| Chart Name            | Business Question                                                          |
+| --------------------- | -------------------------------------------------------------------------- |
+| Bar Chart             | Which industries have the highest number of urgent hiring positions?       |
+| Stacked Bar Chart     | How does hiring urgency vary across company sizes?                         |
+| Monthly Trend Chart   | How does hiring urgency change throughout the year?                        |
+| Comparative Bar Chart | Which experience levels receive the most remote opportunities?             |
+| Packed Bubble Chart   | Which company sizes create the greatest number of job openings?            |
+| Filled Map            | Which countries have the largest number of immediate hiring opportunities? |
 
 ### Tableau Interactive Features
 
@@ -205,165 +301,12 @@ The project defines two supervised Machine Learning problems.
 
 **Objective:** Predict whether a job posting has High, Medium, or Low hiring urgency.
 
-**Input Features:**
-
-- Job Title
-- Country
-- Company Industry
-- Experience Level
-- Technical Skills
-- Company Size
-- Remote Type
-- Job Openings
-
-**Algorithms:**
-
-- Logistic Regression
-- Decision Tree Classifier
-- Random Forest Classifier
-- Gradient Boosting Classifier
-- XGBoost Classifier (optional)
-
-**Evaluation Metrics:**
-
-- Accuracy
-- Precision
-- Recall
-- F1-Score
-- Confusion Matrix
-
-**Model Development Strategy:**
-
-1. Train-test splitting.
-2. Data preprocessing and encoding.
-3. Baseline model development.
-4. Model comparison.
-5. Cross-validation.
-6. Hyperparameter tuning.
-7. Model evaluation.
-8. Feature importance analysis.
-
-*Important: Predictive model performance and feature importance must be reported using actual experimental results. The models should not be interpreted as proving causal relationships.*
-
-## 💡 8. Key Business Insights Expected
-
-The analysis is designed to help stakeholders understand:
-
-- Geographic distribution of AI job opportunities.
-- High-demand job titles and industries.
-- Salary differences across experience levels.
-- Technical skills associated with job opportunities.
-- Salary differences across work arrangements.
-- Countries with strong technical skill demand.
-- High-urgency recruitment patterns.
-- Changes in AI hiring demand across the dataset's time period.
-
-## 🚀 9. Live Project Application
-
-Explore the interactive AI Job Market Analytics application:
-
-### [🚀 Open Live Streamlit Dashboard](https://7nkdmwur7rvmpdeqp47ufb.streamlit.app/)
-
-The application provides an interactive environment to explore job-market analytics and predictive intelligence.
-
-
-The application will open in your local browser.
-
-*Make sure the dataset and required model files are available at the paths configured in your application.*
-
-## 📂 11. Recommended Project Structure
-
-```text
-AI-Job-Market-Intelligence/
-│
-├── Dataset/
-│   └── AI Job Market Dataset.csv
-│
-├── SQL/
-│   └── business_analysis.sql
-│
-├── Notebooks/
-│   ├── Data_Cleaning.ipynb
-│   ├── Exploratory_Data_Analysis.ipynb
-│   └── Feature_Engineering.ipynb
-│
-├── Machine_Learning/
-│   ├── Salary_Prediction.ipynb
-│   ├── Hiring_Urgency_Classification.ipynb
-│   └── Model_Evaluation.ipynb
-│
-├── Models/
-│   ├── salary_model.pkl
-│   └── urgency_model.pkl
-│
-├── Tableau/
-│   ├── Dashboard_1_Job_Market_Overview.twbx
-│   ├── Dashboard_2_Salary_Analytics.twbx
-│   ├── Dashboard_3_Skills_Analysis.twbx
-│   └── Dashboard_4_Hiring_Intelligence.twbx
-│
-├── app.py
-├── requirements.txt
-├── README.md
-└── .gitignore
-```
-
-*This is a recommended organization; adjust filenames to match your actual repository.*
-
-## 🎯 12. Skills Demonstrated
-
-| Domain           | Skills                                                  |
-| ---------------- | ------------------------------------------------------- |
-| Data Analytics   | Data Cleaning, EDA, KPI Analysis, Business Insights     |
-| SQL              | Joins, CTEs, Subqueries, Aggregations, Window Functions |
-| Python           | Pandas, NumPy, Data Processing, Automation              |
-| Visualization    | Tableau, Plotly, Matplotlib, Seaborn                    |
-| Machine Learning | Regression, Classification, Feature Engineering         |
-| Statistics       | Correlation, Distribution, Outlier Analysis             |
-| Deployment       | Streamlit, Git, GitHub                                  |
-
-## 🔮 13. Future Enhancements
-
-- Real-time AI job market data integration.
-- Advanced salary prediction models.
-- Additional job-market forecasting.
-- Interactive country-level comparison.
-- More detailed skill recommendation analysis.
-- Automated dashboard refresh.
-- Cloud deployment and model monitoring.
-
-## ⚠️ 14. Project Limitations
-
-- Analysis is based on the supplied dataset and its 2020–2026 coverage.
-- Results may not represent the entire global job market.
-- Salary values may differ from actual compensation offered by employers.
-- Predictive performance depends on the quality and representativeness of the available data.
-- Model predictions are estimates, not guaranteed hiring or salary outcomes.
-
-## 👨‍💻 15. Connect With Me
-
-**Vishal Rathod**
-Data Analytics  & Data Science | Python | SQL | Tableau | Machine Learning
-
-I am passionate about transforming raw data into meaningful business insights and developing data-driven solutions.
-
-\<p align="left">
-&#x20; \<a href="[https://www.linkedin.com/in/vishal-rathod-0a2435386/](https://www.linkedin.com/in/vishal-rathod-0a2435386/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/vishalrathod7453](https://github.com/vishalrathod7453)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:vishalrathod7453\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://7nkdmwur7rvmpdeqp47ufb.streamlit.app/](https://7nkdmwur7rvmpdeqp47ufb.streamlit.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Streamlit-Live_Project-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-Live_Project-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />
-&#x20; \</a>
-\</p>
-
----
-
-### ⭐ If you find this project interesting, feel free to explore the live application and connect with me!
-
-**Thank you for visiting my project!**
+<p align="center">
+  <a href="https://7nkdmwur7rvmpdeqp47ufb.streamlit.app/">
+    <img src="https://img.shields.io/badge/🚀_Live_Dashboard-Open_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Streamlit Dashboard" />
+  </a>
+  <img src="https://img.shields.io/badge/Python-Analytics-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Tableau-Visualization-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
+  <img src="https://img.shields.io/badge/Machine_Learning-Predictive_AI-8A2BE2?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning" />
+</p>
